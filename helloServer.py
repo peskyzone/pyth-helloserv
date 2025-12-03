@@ -15,7 +15,7 @@ class testHTTPServer_RequestHandler(BaseHTTPRequestHandler):
         self.end_headers()
  
         # Send message back to client
-        message = "Hello world!"
+        message = "Hello world! Hello Hind!!!"
         # Write content as utf-8 data
         self.wfile.write(bytes(message, "utf8"))
         return
@@ -27,7 +27,10 @@ def run():
   # Choose port 8080, for port 80, which is normally used for a http server, you need root access
   server_address = ('0.0.0.0', 8081)
   httpd = HTTPServer(server_address, testHTTPServer_RequestHandler)
-  print('running server...')
+  #print('running server...
+  
+  print("Server running at http://localhost:8081")
+#')
   httpd.serve_forever()
  
  
